@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% unless page.url == '/' %}{{ page.title | escape }} · {% endunless %}{{ site.title | escape }}</title>
+  <meta name="description" content="{{ site.description | escape }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header>
+    <div class="bar">
+      <a class="initials" href="{{ '/' | relative_url }}" aria-label="Xingyu Zhu, home">XZ</a>
+      <nav aria-label="Main navigation">
+        <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
+        <a href="{{ '/teaching/' | relative_url }}"{% if page.url == '/teaching/' %} aria-current="page"{% endif %}>Teaching</a>
+        <a href="{{ '/research/' | relative_url }}"{% if page.url == '/research/' %} aria-current="page"{% endif %}>Research</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    {% if page.url == '/' %}
+    <div class="profile">
+      <div>
+        <h1>{{ page.display_name | escape }} <span lang="zh-Hans">({{ page.chinese_name | escape }})</span></h1>
+        <p class="position">{{ page.position | escape }}<br>{{ page.institution | escape }}</p>
+        <dl>
+          <div><dt>Email</dt><dd>{{ page.email_display | escape }}</dd></div>
+          <div><dt>Office</dt><dd>{{ page.office | escape }}</dd></div>
+        </dl>
+      </div>
+      <img src="{{ page.photo | relative_url }}" alt="{{ page.photo_alt | escape }}" width="985" height="599">
+    </div>
+    {% else %}
+    <h1 class="page-heading">{{ page.title | escape }}</h1>
+    {% endif %}
+    <div class="prose">{{ content }}</div>
+  </main>
+</body>
+</html>
