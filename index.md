@@ -22,4 +22,4 @@ I was a postdoc at the [Fields Institute](http://www.fields.utoronto.ca/) for th
 
 My research is mainly about geometric analysis on metric measure spaces with Ricci curvature lower bounds and its applications to topology.
 
-Here is my [CV (PDF)](assets/cv.pdf).
+Here is my [CV (PDF)](assets/Xingyu_CV.pdf).
