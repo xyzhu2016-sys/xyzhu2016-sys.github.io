@@ -1,0 +1,6 @@
+title: Xingyu Zhu
+description: Academic homepage of Xingyu Zhu at Michigan State University.
+url: "https://xyzhu2016-sys.github.io"
+markdown: kramdown
+exclude:
+  - README.md
