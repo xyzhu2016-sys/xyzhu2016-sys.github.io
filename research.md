@@ -44,4 +44,12 @@ permalink: /research/
 
 - (AI assisted) *Positive scalar curvature and volume growth*, with Bochao Kong, submitted. [arXiv:2608.14438](https://arxiv.org/abs/2608.14438).
 
+## AI slop
+
+Everything I post in this section is AI-generated. I made no contribution to any of it and claim no originality or credit for it.
+
+- *Yau’s scalar curvature integral under noncollapse — Local bounds, volume growth and examples at infinity*. [PDF](/assets/noncollapsed_yau.pdf)
+
+- *Yau’s scalar curvature integral under noncollapse — Bounds in dimension three and global counterexamples*. [PDF](/assets/noncollapsed_yau_3d.pdf)
+
 You can also find me on [Google Scholar](https://scholar.google.com/citations?user=aqS-BU8AAAAJ&hl=en) and [arXiv](https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=zhu%2Cxingyu&terms-0-field=author&classification-mathematics=y&classification-physics_archives=all&classification-include_cross_list=exclude&date-filter_by=all_dates&date-year=&date-from_date=&date-to_date=&date-date_type=submitted_date&abstracts=show&size=50&order=-announced_date_first).
