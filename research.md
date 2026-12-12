@@ -46,7 +46,7 @@ permalink: /research/
 
 ## AI slop
 
-Everything I post in this section is AI-generated. I made no contribution to any of it and claim no originality or credit for it.
+Everything I post in this section is AI-generated and is subjected to independent verifications. I made no contribution to any of it and claim no originality or credit for it.  
 
 - *Yau’s scalar curvature integral under noncollapse — Local bounds, volume growth and examples at infinity*. [PDF](/assets/noncollapsed_yau.pdf)
 
